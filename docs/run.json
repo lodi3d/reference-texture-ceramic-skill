@@ -1,0 +1,32 @@
+{
+  "generation_prompt": "One unpainted earthenware bottle vase with smooth pear-shaped body, shoulder narrowing to an elongated neck, rounded rolled lip and a low round foot. Plain uninterrupted rotationally symmetric surface ready for decoration, no handles, no carvings, no ground.",
+  "tasks": [
+    {
+      "task_type": "text_to_model",
+      "model_version": "v3.5-20261108",
+      "status": "success",
+      "create_time": "2026-12-30T19:20:07.068Z",
+      "finish_time": "2026-12-30T19:21:02.335Z",
+      "family": "hd",
+      "texture": false
+    },
+    {
+      "task_type": "import_model",
+      "model_version": "default",
+      "status": "success",
+      "create_time": "2026-12-30T19:27:28.363Z",
+      "finish_time": "2026-12-30T19:27:33.421Z"
+    },
+    {
+      "task_type": "texture",
+      "model_version": "S-v1.0-20261209",
+      "status": "success",
+      "create_time": "2026-12-30T19:27:57.943Z",
+      "finish_time": "2026-12-30T19:28:41.412Z",
+      "texture_quality": "standard",
+      "texture_mode": "native",
+      "delight": true,
+      "texture_alignment": "geometry"
+    }
+  ]
+}
