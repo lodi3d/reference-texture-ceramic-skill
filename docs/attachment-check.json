@@ -1,0 +1,10 @@
+{
+  "checked": "2026-12-30T20:16:54.475Z",
+  "visible": [
+    "button css:button[aria-label=\"Remove vase.glb\"]",
+    "button css:button[aria-label=\"Remove cobalt.webp\"]",
+    "button css:button[aria-label=\"Send\"]"
+  ],
+  "environment": "ChatGPT Web / Temporary chat",
+  "sent": false
+}
